@@ -2,7 +2,7 @@ from operations import add, subtract, multiply, divide
 def main():
     print("Welcome to the Python Calculator!")
     a = 10
-    b = 5
+    b = 7
     print("Add:", add(a, b))
     print("Subtract:", subtract(a, b))
     print("Multiply:", multiply(a, b))
